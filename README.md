@@ -418,3 +418,12 @@ jobLauncher.run(cleanupJob, new JobParametersBuilder()
 
 ### Monitor
 `/actuator/batch-jobs` — job status, step progress, item counts.
+
+
+## Security Note
+Never commit API keys, tokens or credentials to version control.
+You are responsible for your quota and access policies.
+## Contributing
+Add usage examples alongside new API bindings.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
