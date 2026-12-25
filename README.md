@@ -443,3 +443,21 @@ These principles guide every cuelume API change.
 8. **Deprecate gracefully** — add `Sunset` header, support at least one minor release
 
 Violation? Open a PR review comment.
+
+
+## Logging
+
+cuelume uses SLF4J with Logback (JSON format in production).
+
+### Log Levels
+| Level | When |
+|-------|------|
+| ERROR | Unrecoverable failures |
+| WARN | Recoverable issues, degraded perf |
+| INFO | Key lifecycle events |
+| DEBUG | Developer diagnostic |
+| TRACE | Low-level details (avoid in prod) |
+
+### Correlation ID
+Every request carries `X-Request-ID` — propagates through logs via MDC.
+Log format: `2026-01-15 10:30:00 INFO  [req-a1b2] com.example.Service - Processed item id=42`
