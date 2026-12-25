@@ -461,3 +461,11 @@ cuelume uses SLF4J with Logback (JSON format in production).
 ### Correlation ID
 Every request carries `X-Request-ID` — propagates through logs via MDC.
 Log format: `2026-01-15 10:30:00 INFO  [req-a1b2] com.example.Service - Processed item id=42`
+
+
+## Deployment
+This software is designed for local self-hosting.
+No official managed cloud service is offered.
+You are responsible for your own infrastructure security.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
